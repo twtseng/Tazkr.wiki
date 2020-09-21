@@ -4,7 +4,7 @@
 ## Description: 
 This will be a task manager program that will utilize Kanban board layout as well as a timeline baked into it, in order to keep the user visually organized on what the current tasks at hand are as well as time oriented keeping the user on track with deadlines set.
 
-This is a project we created initially for the Python stack. In that project, we got the project to a proof of concept stage. In this project, we want to make an actual fully functional app, hosted in the cloud, that we can actually use.
+This is a project we created initially for the Python stack. In that project, we got the project to a proof of concept stage. In this project, we want to make an actual fully functional app, hosted in the cloud, that we can actually use, and use for interview demo purposes.
 
 
 ## Who is the application for?
@@ -59,10 +59,10 @@ See the [initial prototype](http://tazkr-1242189523.us-east-2.elb.amazonaws.com/
 
 # Section 4: Technical Considerations
 ## Stack components
-React (frontend)
-ASP.Net Core (server)
-Database (SQLAzure)
-Azure Webapp hosting
+* React (frontend)
+* ASP.Net Core (server)
+* Database (SQLAzure)
+* Azure Webapp hosting
 
 # Section 5: Work Distribution
 
