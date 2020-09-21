@@ -19,6 +19,7 @@ It will help them by allowing them to visually map out tasks and subtasks that n
 * Assigning tasks
 
 # Section 2: Wireframes
+See the [initial prototype](http://tazkr-1242189523.us-east-2.elb.amazonaws.com/) here for design
 
 # Section 3: Feature List
 * Login and registration
