@@ -33,6 +33,7 @@ See the [initial prototype](http://tazkr-1242189523.us-east-2.elb.amazonaws.com/
 * Able to add task to lists and move tasks between lists - P0
 * Drag and drop - P0
 * Able to create sub-tasks dependant on other tasks - P2
+* See historical views of boards - P1
 * Able to flag tasks to categorize them by priority - P1
 * Deadlines for tasks(?) - P1
 * Tags for type of task (bugfix/feature) - P1
